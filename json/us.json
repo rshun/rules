@@ -102,7 +102,8 @@
                 "tubitv.com",
                 "steamstatic.com",
                 "groq.com",
-                "groqstatus.com"
+                "groqstatus.com",
+                "stytch.com"
             ],
             "ip_cidr": [
                 "69.197.153.0/24",
