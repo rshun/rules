@@ -145,3 +145,4 @@ payload:
   - DOMAIN-SUFFIX,tubitv.com
   - DOMAIN-SUFFIX,steamstatic.com
   - DOMAIN-SUFFIX,groq.com
+  - DOMAIN-SUFFIX,groqstatus.com

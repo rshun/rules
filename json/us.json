@@ -101,7 +101,8 @@
                 "kubb.tv",
                 "tubitv.com",
                 "steamstatic.com",
-                "groq.com"
+                "groq.com",
+                "groqstatus.com"
             ],
             "ip_cidr": [
                 "69.197.153.0/24",
