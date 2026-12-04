@@ -100,7 +100,8 @@
                 "openart.ai",
                 "kubb.tv",
                 "tubitv.com",
-                "steamstatic.com"
+                "steamstatic.com",
+                "groq.com"
             ],
             "ip_cidr": [
                 "69.197.153.0/24",

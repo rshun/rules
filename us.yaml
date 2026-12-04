@@ -144,3 +144,4 @@ payload:
   - DOMAIN-KEYWORD,cloudflare
   - DOMAIN-SUFFIX,tubitv.com
   - DOMAIN-SUFFIX,steamstatic.com
+  - DOMAIN-SUFFIX,groq.com
